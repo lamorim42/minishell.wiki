@@ -1,4 +1,4 @@
-# Welcome to the minishell wiki!
+# Welcome to the miaushell wiki!
 
 # How do minishell works
 
