@@ -1,8 +1,13 @@
 
-# How do minishell works :smiley_cat:
+# Index
+
+1. [How to minishell works](#howtoworks)
+2. [Functions allowed to project](#functionsAllowed)
+
+<h1 id="howtoworks">How to minishell works :smiley_cat:</h1>
 
 [ ] TODO
 
-# Functions
+<h1 id="functionsAllowed">Functions allowed to project</h1>
 
 [ ] TODO
